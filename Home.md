@@ -2,9 +2,7 @@ Welcome to the dlovely-mysql wiki!
 
 [![NPM Version][npm-version-image]][npm-url] [![NPM License][npm-license-image]][npm-url] [![NPM Downloads][npm-downloads-image]][npm-url] [![NPM Types][npm-types-image]][npm-url] [![Node.js Version][node-image]][node-url]
 
-## 目录
-
-- [安装](#安装)
+- [安装](https://github.com/MZ-Dlovely/dlovely-mysql/wiki/安装)
 - [快速上手](#快速上手)
 - [建立连接](#建立连接)
   - [一次性连接](#一次性连接)
