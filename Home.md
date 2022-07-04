@@ -2,6 +2,27 @@ Welcome to the dlovely-mysql wiki!
 
 [![NPM Version][npm-version-image]][npm-url] [![NPM License][npm-license-image]][npm-url] [![NPM Downloads][npm-downloads-image]][npm-url] [![NPM Types][npm-types-image]][npm-url] [![Node.js Version][node-image]][node-url]
 
+## 目录
+
+- [安装](#安装)
+- [快速上手](#快速上手)
+- [建立连接](#建立连接)
+  - [一次性连接](#一次性连接)
+  - [持续连接](#持续连接)
+  - [创建连接池](#创建连接池)
+  - [自行连接](#自行连接)
+- [数据库连接配置](#数据库连接配置)
+- [代理连接配置](#代理连接配置)
+  - [debug模式](#debug模式)
+  - [设置最高重连次数](#设置最高重连次数)
+- [数据库操作](#数据库操作)
+  - [INSERT](#insert)
+  - [DELETE](#delete)
+  - [UPDATE](#update)
+  - [SELECT](#select)
+  - [WHERE](#where)
+  - [GET](#get)
+
 [npm-url]: https://npmjs.org/package/dlovely-mysql
 [npm-version-image]: https://badgen.net/npm/v/dlovely-mysql
 [npm-license-image]: https://badgen.net/npm/license/dlovely-mysql
